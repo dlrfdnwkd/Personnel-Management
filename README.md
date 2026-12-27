@@ -2,7 +2,7 @@
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Swing](https://img.shields.io/badge/Swing-4B5563?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-사원, 부서, 프로젝트, 퇴직자를 관리하는 데스크톱 프로그램입니다. 2019년에 Java Swing과 JDBC로 만들었습니다.
+사원, 부서, 프로젝트, 퇴직자를 관리하는 데스크톱 프로그램입니다. 2018년 10월에 Java Swing과 JDBC로 혼자 만들었습니다.
 
 ## 할 수 있는 일
 
